@@ -1,0 +1,16 @@
+{
+  "students": [],
+  "classes": [],
+  "sessions": [],
+  "homework": [],
+  "marking": [],
+  "parentComms": [],
+  "payments": [],
+  "resources": [],
+  "exams": [],
+  "settings": {
+    "name": "",
+    "email": "",
+    "currency": "£"
+  }
+}
